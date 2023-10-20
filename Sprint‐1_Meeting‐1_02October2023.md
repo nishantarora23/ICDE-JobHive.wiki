@@ -15,7 +15,7 @@
 * Bhargav Patel
 * Merlin Mary Abraham
 * Nishant Arora
-* Nishant B
+* Nishant Barua
 
 ### **Agenda:**
 1. Requirement Analysis
